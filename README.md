@@ -52,7 +52,7 @@ Project-1-Retail-Sales/
 
 ## 📷 Dashboard Preview
 
-(Add screenshot here after uploading to GitHub)
+![Dashboard Preview](visuals/dashboard_preview.png)
 
 ---
 
